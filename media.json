@@ -1,0 +1,22 @@
+{
+  "media": [
+    {
+      "id": 1,
+      "type": "image",
+      "title": "Paisaje Natural",
+      "url": "https://picsum.photos/600/400"
+    },
+    {
+      "id": 2,
+      "type": "audio",
+      "title": "Audio de Prueba",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    {
+      "id": 3,
+      "type": "video",
+      "title": "Video de Prueba",
+      "url": "https://www.html5rocks.com/en/tutorials/video/basics/devstories.mp4"
+    }
+  ]
+}
